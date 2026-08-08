@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harisha F | Portfolio</title>
+  <meta name="description" content="Portfolio of Harisha F - B.Tech Information Technology student, developer, and data enthusiast." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background particles -->
+  <div class="particles" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav-container">
+      <a href="#home" class="logo">Harisha<span class="logo-dot">.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-title">Harisha F</h1>
+        <div class="hero-role">
+          <span id="typewriter"></span><span class="cursor">|</span>
+        </div>
+        <p class="hero-summary">
+          B.Tech Information Technology student passionate about building thoughtful,
+          functional solutions at the intersection of software, data, and real-world impact.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+          <a href="assets/Resume-H.pdf" class="btn btn-outline" download>Download CV</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://linkedin.com/in/harisha-farooq" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/HARISHA122004" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <a href="mailto:harishafarooq29@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-frame">
+          <img src="assets/portrait.jpg" alt="Harisha F portrait" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="image-fallback">HF</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">Driven by curiosity.<br />Built with purpose.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <h3>Who I Am</h3>
+          <p>
+            I'm a final-year B.Tech Information Technology student at Dr. NGP Institute of Technology
+            with a strong foundation in programming, data analysis, and web development. I enjoy
+            turning complex problems into simple, elegant solutions.
+          </p>
+        </div>
+        <div class="about-card reveal">
+          <h3>What I Do</h3>
+          <p>
+            From building responsive websites to developing AI-powered face recognition systems and
+            accessibility tools, I love projects that combine creativity with real-world impact.
+          </p>
+        </div>
+        <div class="about-card reveal">
+          <h3>Where I'm Headed</h3>
+          <p>
+            I'm looking for opportunities in a dynamic organization where I can apply my technical
+            skills, grow as a developer, and contribute to meaningful products.
+          </p>
+        </div>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat">
+          <span class="stat-number" data-target="8.46">0</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-label">Mini Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="5">0</span>
+          <span class="stat-label">Languages</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Skills</p>
+        <h2 class="section-title">Tools & Technologies</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon">🐍</div>
+          <h3>Python</h3>
+          <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">☕</div>
+          <h3>Java</h3>
+          <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🗄️</div>
+          <h3>SQL</h3>
+          <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🧹</div>
+          <h3>Data Cleaning</h3>
+          <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">📊</div>
+          <h3>Data Analysis</h3>
+          <div class="skill-bar"><div class="skill-progress" data-width="72"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🌐</div>
+          <h3>Web Scraping</h3>
+          <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🖥️</div>
+          <h3>Virtual Box</h3>
+          <div class="skill-bar"><div class="skill-progress" data-width="65"></div></div>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-icon">🎨</div>
+          <h3>HTML / CSS / Bootstrap</h3>
+          <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
+        </div>
+      </div>
+      <div class="soft-skills reveal">
+        <span class="soft-skill">Adaptability</span>
+        <span class="soft-skill">Leadership</span>
+        <span class="soft-skill">Communication</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Projects</p>
+        <h2 class="section-title">Things I've Built</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-image" style="--accent:#4f46e5">
+            <span>QR</span>
+          </div>
+          <div class="project-body">
+            <h3>Visual Product Identification for Blind People</h3>
+            <p>
+              An accessibility-focused solution where QR codes are linked to embedded audio
+              descriptions, helping visually impaired users identify products independently.
+            </p>
+            <div class="project-tags">
+              <span>QR Integration</span>
+              <span>Accessibility</span>
+              <span>Audio</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-image" style="--accent:#5cbdb9">
+            <span>AI</span>
+          </div>
+          <div class="project-body">
+            <h3>Intelligent Face Detector</h3>
+            <p>
+              An AI-powered face recognition system using Python, OpenCV, and InsightFace for
+              real-time tracking, auto-registration of visitors, and unique visitor counting.
+            </p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>OpenCV</span>
+              <span>InsightFace</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Experience -->
+  <section class="section timeline-section" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Education & Experience</p>
+        <h2 class="section-title">My Journey</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2022 — 2026</span>
+            <h3>B.Tech Information Technology</h3>
+            <p>Dr. NGP Institute of Technology · CGPA 8.46 (till 6th Sem)</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025</span>
+            <h3>Internship — Krish Tec, Coimbatore</h3>
+            <p>Built a responsive website using HTML, CSS, and Bootstrap with interactive UI components.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024 — 2025</span>
+            <h3>Student Council Member</h3>
+            <p>Dr. NGP Institute of Technology — leadership and campus initiatives.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2021 — 2022</span>
+            <h3>Higher Secondary Education</h3>
+            <p>Vidhyasagar International Public School · 77.4%</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2019 — 2020</span>
+            <h3>Secondary School Leaving Certificate</h3>
+            <p>AVP Trust National Matriculation Higher Secondary School · 80.2%</p>
+          </div>
+        </div>
+      </div>
+      <div class="certifications reveal">
+        <h3>Certifications</h3>
+        <div class="cert-list">
+          <div class="cert-item">
+            <span class="cert-dot"></span>
+            <span>NPTEL — Java</span>
+          </div>
+          <div class="cert-item">
+            <span class="cert-dot"></span>
+            <span>NPTEL — Industrial IoT 4.0 (Elite)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Let's Connect</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <a href="mailto:harishafarooq29@gmail.com" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p>harishafarooq29@gmail.com</p>
+            </div>
+          </a>
+          <a href="tel:+919655763721" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 9655763721</p>
+            </div>
+          </a>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div>
+              <h4>Location</h4>
+              <p>Tiruppur, Tamil Nadu</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" required placeholder=" " />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" required placeholder=" " />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" required placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Harisha F. Built with care.</p>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/harisha-farooq" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/HARISHA122004" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:harishafarooq29@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

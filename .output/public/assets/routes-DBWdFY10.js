@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./index-yOGS5MxU.js";var r=t(e()),i=n();function a(){return(0,r.useEffect)(()=>{window.location.replace(`/portfolio/index.html`)},[]),(0,i.jsx)(`div`,{style:{minHeight:`100vh`,background:`#0b0f2a`,color:`#fff`,display:`flex`,alignItems:`center`,justifyContent:`center`,fontFamily:`system-ui`},children:`Loading portfolio…`})}export{a as component};
