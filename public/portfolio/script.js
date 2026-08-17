@@ -61,7 +61,7 @@ document.querySelectorAll(".nav-link").forEach((link) => {
 });
 
 const typewriter = document.getElementById("typewriter");
-const roles = ["Web Developer", "Full-Stack Builder", "Problem Solver"];
+const roles = ["Data & Analytics Enthusiast", "AI & IoT Project Builder", "Problem Solver"];
 if (typewriter) {
   let roleIndex = 0;
   let characterIndex = 0;
